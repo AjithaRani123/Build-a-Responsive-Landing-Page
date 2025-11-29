@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unbundl — Landing Page</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">Unbundl</a>
+
+      <nav class="nav" id="navMenu" aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#about">About</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Build beautiful landing pages from Figma — fast.</h1>
+        <p>Create a responsive, pixel-perfect site using HTML, CSS, and vanilla JavaScript. No frameworks required.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#pricing">Get started</a>
+          <a class="btn outline" href="#features">Learn more</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="images/hero.jpg" alt="Mockup of landing page" />
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="section">
+    <div class="container">
+      <h2 class="section-title">Features</h2>
+      <p class="section-sub">Everything you need to translate designs into working pages.</p>
+
+      <div class="features-grid">
+        <article class="feature-card">
+          <img src="images/feature-1.svg" alt="" aria-hidden="true" />
+          <h3>Pixel-perfect</h3>
+          <p>Follow Figma spacing, fonts and color tokens to keep visual fidelity.</p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/feature-2.svg" alt="" aria-hidden="true" />
+          <h3>Responsive</h3>
+          <p>Mobile-first layouts and media queries for all viewports.</p>
+        </article>
+
+        <article class="feature-card">
+          <img src="images/feature-3.svg" alt="" aria-hidden="true" />
+          <h3>Simple JS</h3>
+          <p>Vanilla JS for navigation, smooth scroll and small interactions.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section alt">
+    <div class="container about-grid">
+      <div>
+        <h2 class="section-title">About this assignment</h2>
+        <p>Choose any 6 sections from the Figma file. Build desktop first, then adapt with breakpoints. Deploy on GitHub Pages or Vercel.</p>
+        <ul class="about-list">
+          <li>HTML5 semantic structure</li>
+          <li>CSS custom properties for easy theming</li>
+          <li>Accessible mobile menu & keyboard friendly</li>
+        </ul>
+      </div>
+      <div class="about-cta">
+        <h3>Ready to deploy?</h3>
+        <p>Push to GitHub and enable Pages, or connect to Vercel/Netlify for instant deploy.</p>
+        <a class="btn primary" href="#pricing">Submit Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section">
+    <div class="container">
+      <h2 class="section-title">What reviewers say</h2>
+      <div class="testimonials-grid">
+        <figure class="testimonial">
+          <img src="images/person1.jpg" alt="Person 1" />
+          <figcaption>
+            <strong>Priya K.</strong>
+            <p>"Clear structure and responsive — easy to evaluate. Great use of semantic HTML."</p>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <img src="images/person2.jpg" alt="Person 2" />
+          <figcaption>
+            <strong>Rohan S.</strong>
+            <p>"Good visual fidelity and performance. Smooth mobile menu and accessibility considered."</p>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial">
+          <img src="images/person3.jpg" alt="Person 3" />
+          <figcaption>
+            <strong>Nisha M.</strong>
+            <p>"Well-documented and easy to deploy. Clean CSS and readable markup."</p>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="section alt">
+    <div class="container">
+      <h2 class="section-title">Pricing</h2>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Free</h3>
+          <p class="price">₹0<span>/project</span></p>
+          <ul>
+            <li>1 page</li>
+            <li>Basic support</li>
+          </ul>
+          <a class="btn outline" href="#">Choose</a>
+        </div>
+
+        <div class="price-card featured">
+          <h3>Pro</h3>
+          <p class="price">₹499<span>/project</span></p>
+          <ul>
+            <li>Multiple pages</li>
+            <li>Priority review</li>
+          </ul>
+          <a class="btn primary" href="#">Choose</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Team</h3>
+          <p class="price">₹1299<span>/project</span></p>
+          <ul>
+            <li>Team collaboration</li>
+            <li>Custom branding</li>
+          </ul>
+          <a class="btn outline" href="#">Choose</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">Unbundl</div>
+      <small>© <span id="year"></span> Unbundl. All rights reserved.</small>
+      <div class="footer-links">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
